@@ -18,6 +18,23 @@ header {
     align-items: center;
 }
 
+.header_menu {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    appearance: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.header_menu span {
+    border-bottom: #0B0A08 solid 2px;
+    width: 20px;
+}
+
 .fram {
     font-family: "Source Serif 4", serif;
     font-size: 16px;
@@ -42,9 +59,21 @@ header {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    height: 500px;
+    min-height: 600px;
     position: relative;
     padding: 144px 10px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero span {
+    border-left: #ffffff solid 1px;
+    width: 239;
+
 }
 
 .hero_title {
