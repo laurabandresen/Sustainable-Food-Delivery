@@ -1,0 +1,18 @@
+.source-serif-4-uniquifier {
+  font-family: "Source Serif 4", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.arimo-uniquifier {
+  font-family: "Arimo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+body {
+    background: #ffffff;
+
+}
