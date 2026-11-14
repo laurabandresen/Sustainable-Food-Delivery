@@ -3,47 +3,40 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
         <link rel="stylesheet" href="css/style.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
 
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600;700&family=Source+Serif+4:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
      <title>FRAM Sustainable Home Food Delivery</title>
     </head>
   
     <body>
-        <header class="fram">FRAM</header>
-        <button class="shopping_cart"></button>
-    </body>
-    <main>
-        <nav>
-        <section class="hero">
-            <img src="hero.png" alt="Nordic landscape with mountains, bright blu sky and green woods">
-            <h1>FRAM</h1>
-            <h2>HOME DELIVERY FROM YOUR LOCAL FARMS</h2>
-         </section>
-         </nav>
+        <header>
+        <p>class="fram">FRAM</p>
+        <button class="shopping_cart">0</button>
+        </header>
 
-         <nav>
+    <main>
+        <section class="hero">
+            <img class="hero_image" src="images/hero.png" alt="Nordic landscape with mountains, bright blu sky and green woods">
+            <h1 class="hero_title">FRAM</h1>
+            <h2 class="hero-subtitle">HOME DELIVERY FROM YOUR LOCAL FARMS</h2>
+         </section>
+
          <section class="middel_section">
             <h2>SHOP OUR SEASONAL SELECTION</h2>
-            <img src="img.png" alt="a varioty of vegetables">
+            <img src="images/img.png" alt="a varioty of vegetables">
                 <p>Updated every week</p>
                 <p>New produce is added continuosly as time goes by the seasons change.</p>
                     <button>Browse our selection</button>
             <h2>ASK US ABOUT ANYTHING</h2>
-            <img src="img 2.png" alt="a man standing in a green field of sheeps">
+            <img src="images/img 2.png" alt="a man standing in a green field of sheeps">
                 <p>All your questions answered</p>
                 <p>New produce is added continuosly as time goes by the seasons change.</p>
          </section>
-         </nav>
 
-         <nav>
          <section class="how_it_works">
             <h2>THIS IS HOW IT WORKS</h2>
                 <ul>
@@ -61,33 +54,39 @@
                     <li>When we deliver your new order, simply leave your empty containers outside. We'll pick them up, clean them thoroughly, and reuse them for future deliveries.</li>
                 </ul>
          </section>
-         </nav>
 
-         <nav>
          <section class="popular_produce">
+
             <h2>POPULAR PRODUCE</h2>
-                <img src="oats.png" alt="oats">
-                <p>Oats</p>
-                <p>1kg</p>
-                <p>48kr / kg</p>
-                <button>Add to basket</button>
+            <div class="products">
 
-                <img src="red onions.png" alt="red onions">
-                <p>Red Onions</p>
-		        <p>0.5 kg</p>
-		        <p>36kr / kg</p>
-		        <button>Add to basket</button>
+                <article class="product_card">
+                    <img src="images/oats.png" alt="Oats">
+                    <p>Oats</p>
+                    <p>1kg</p>
+                    <p>48kr / kg</p>
+                    <button>Add to basket</button>
+                    </article>
 
-                <img src="garlic.png" alt="garlic stubs">
-		        <p>Garlic</p>
-		        <p>0.2 kg</p>
-		        <p>48kr / kg</p>
-                <button>Add to basket</button>
-         </section>
-         </nav>
+                <article class="product_card">
+                    <img src="images/red onions.png" alt="red onions">
+                    <p>Red Onions</p>
+		            <p>0.5 kg</p>
+		            <p>36kr / kg</p>
+		            <button>Add to basket</button>
+                </article>
+
+                <article class="product_card">
+                    <img src="images/garlic.png" alt="garlic stubs">
+		            <p>Garlic</p>
+		            <p>0.2 kg</p>
+		            <p>48kr / kg</p>
+                    <button>Add to basket</button>
+                </article>
+            </div>
+        </section>
     </main>
 
-    <nav>
     <footer>
         <h2>FRAM</h2>
         <h2>STAY UPDATED</h2>
@@ -95,10 +94,13 @@
 
         <form>
             <label for="name">First name</label>
-            <input type="name" id="name" name="First name" required>
+            <input type="text" id="name" name="First name" required>
+           
             <label for="email">E-mail adress</label>
             <input type="email" id="email" name="E-mail adress" required>
+
+            <button type="submit">Send</button>
         </form>
     </footer>
-    </nav>
+    </body>
 </html>
