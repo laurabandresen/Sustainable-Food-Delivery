@@ -118,3 +118,44 @@ p {
     font-family: "Arimo", sans-serif;    
 
 }
+
+/* MIDDEL SECTION */
+
+.middel_section {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.SHOP, .ASK {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: center;
+    text-align: center;
+    margin: 0, 10px;
+    max-width: fit-content;
+}
+
+.SHOP img, .ASK img {
+    width: 100%;
+    justify-content: center;
+    margin: 0, 10px;
+    size: 300px;
+    align-items: center;
+    border-radius: 16px;
+}
+
+.middel_button {
+    width: 200px;
+    height: 60px;
+    background-color: #CB1D0B;
+    border-radius: 8px;
+    border-style: none;
+    margin: auto;
+    color: #ffffff;
+}
+
+.ASK h2, .SHOP h2 {
+padding: 16px;
+}
