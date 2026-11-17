@@ -110,7 +110,7 @@ h1 {
 
 h2 {
     font-family: "Arimo", sans-serif;    
-    font-size: 36px;
+    font-size: 25px;
     font-weight: 400;
 }
 
@@ -125,37 +125,54 @@ p {
     display: flex;
     flex-direction: row;
     gap: 20px;
+    padding: 40px 20px;
 }
 
 .SHOP, .ASK {
     display: flex;
     flex-direction: column;
     flex: 1;
-    justify-content: center;
+    align-items: center;
     text-align: center;
-    margin: 0, 10px;
-    max-width: fit-content;
+    min-width: none;
+    gap: 15px;
 }
 
 .SHOP img, .ASK img {
     width: 100%;
-    justify-content: center;
-    margin: 0, 10px;
-    size: 300px;
-    align-items: center;
-    border-radius: 16px;
+    max-width: 290px;
+    height: 200px;
+    border-radius: 8px;
+    object-fit: cover;
 }
 
 .middel_button {
-    width: 200px;
-    height: 60px;
+    width: 290px;
+    height: 30px;
     background-color: #CB1D0B;
-    border-radius: 8px;
+    border-radius: 5px;
     border-style: none;
-    margin: auto;
+    margin-top: auto;
     color: #ffffff;
 }
 
 .ASK h2, .SHOP h2 {
-padding: 16px;
+    padding: 0;
+    margin: 0;
+    max-width: 350px;
+    min-height: 70px;
+}
+
+.ASK p, .SHOP p {
+    margin: 0;
+    max-width: 270px;
+    font-size: 14px;
+}
+
+.hero_section_line {
+    width: 1px;
+    height: 239px;
+    background-color: #0B0A08;
+    margin: 25px 0;
+    flex-shrink: 0;
 }
