@@ -115,7 +115,8 @@ h2 {
 }
 
 p {
-    font-family: "Arimo", sans-serif;    
+    font-family: "Arimo", sans-serif;
+    font-size: 14px;    
 
 }
 
@@ -176,3 +177,24 @@ p {
     margin: 25px 0;
     flex-shrink: 0;
 }
+
+/* THIS IS HOW IT WORKS - SECTIONS*/
+
+.how_it_works {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    background-color: #F7F2DE;
+
+}
+
+.how_it_works h2 {
+
+}
+
+/*.order, .this, .scan, .swap {
+    display: flex;
+    flex-direction: column;
+    margin-right: 5%;
+    
+}
+
