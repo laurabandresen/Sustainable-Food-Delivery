@@ -188,13 +188,38 @@ p {
 }
 
 .how_it_works h2 {
+    display: flex;
+    align-items: center;
+    margin: 0 20%;
+    max-width: fit-content;
+    
+}
+
+.how_it_works h3 {
+    font-weight: 100;
 
 }
 
-/*.order, .this, .scan, .swap {
-    display: flex;
-    flex-direction: column;
-    margin-right: 5%;
-    
+a {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    color: #49484B;
+    text-decoration: none;
+    font-size: 12px;
+    padding-top: 2%;
+
+}
+
+
+.order, .this, .scan, .swap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: #0B0A08 solid 0.5px;
+    padding: 50px;
+    justify-content: left;
+}
+
+.how_it_works p {
+    font-size: 12px;
 }
 
