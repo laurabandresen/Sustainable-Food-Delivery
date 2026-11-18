@@ -274,7 +274,7 @@ p {
 .products {
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: space-around;
     padding: 5px;
 }
 
@@ -298,7 +298,65 @@ p {
     width: 145px;
     height: 30px;
     border-style: none;
-    position: absolute;
     padding-right: 20px;
     margin-left: 5px;
+}
+
+/* FOOTER */
+
+.stay_updated {
+    background-color: #CB1D0B;
+    color: #ffffff;
+    height: fit-content;
+}
+
+.footer_logo{
+    font-family: "Source Serif 4", serif;
+    font-weight: 200;
+    border-bottom: #ffffff solid 1px;
+    margin: 25px 0 0 35px;
+    padding-top: 35px;
+    padding-bottom: 10px;
+}
+
+.footer_title {
+    font-family: "Arimo", sans-serif;
+    margin: 35px;
+    padding-bottom: 30px;
+}
+
+footer p {
+    font-family: "Source Serif 4", serif;
+    width: 430px;
+    margin-left: 35px;
+    width: 350px;
+    font-weight: 100;
+    font-size: 16px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: 25px;
+    width: 430px;
+    
+}
+
+form input {
+    width: 350px;
+    height: 30px;
+    margin-left: 10px;
+}
+
+form button {
+    color: #49484B;
+    background-color: #E1EAF0;
+    border-style: none;
+    border-radius: 5px;
+    width: 364px;
+    height: 37px;
+    margin: 30px 0;
+    margin-bottom: 50px;
+    margin-left: 10px;
 }
