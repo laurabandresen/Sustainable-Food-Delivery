@@ -237,3 +237,29 @@ p {
     margin: 0;
 }
 
+@media (max-width: 768px) {
+    .how_it_works {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* POPULAR PRODUCE */
+
+.popular_produce {
+    margin: 45px 30px;
+    padding: 0;
+}
+
+.products {
+    display: flex;
+    flex-direction: row;
+}
+
+.product_card {
+
+}
+
+.product_button {
+
+}
