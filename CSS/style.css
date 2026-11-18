@@ -169,9 +169,9 @@ p {
     font-size: 14px;
 }
 
-.hero_section_line {
+.middel_section_line {
     width: 1px;
-    height: 239px;
+    height: 350px;
     background-color: #0B0A08;
     margin: 25px 0;
     flex-shrink: 0;
