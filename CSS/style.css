@@ -120,6 +120,12 @@ p {
 
 }
 
+@media (max-width: 768px) {
+    .hero_title {
+        font-size: 100px;
+    }
+}
+
 /* MIDDEL SECTION */
 
 .middel_section {
@@ -176,6 +182,16 @@ p {
     background-color: #0B0A08;
     margin: 25px 0;
     flex-shrink: 0;
+}
+@media (max-width: 768px) {
+    .middel_section {
+        flex-direction: column;
+    }
+
+    .middel_section_line {
+        width: 350px;
+        height: 1px;
+    }
 }
 
 /* THIS IS HOW IT WORKS - SECTIONS*/
@@ -339,12 +355,18 @@ p {
 
 @media (max-width: 768px) {
     .products {
-        flex-direction: column;
         gap: 32px;
+        overflow-x: auto;
     }
 
     .product_card {
-        width: 100%;
+        width: 90%;
+        flex-shrink: 0;
+        flex-basis: 260px;
+    }
+
+    .product_button {
+        
     }
 }
 
@@ -431,4 +453,16 @@ form button {
     margin: 10px 0;
     margin-bottom: 50px;
     margin-left: 10px;
+}
+
+@media (max-width: 768px) {
+    form button {
+        width: 330px;
+        margin-left: 6px;
+    }
+
+    form input {
+        width: 310px;
+        margin-left: 6px;
+    }
 }
