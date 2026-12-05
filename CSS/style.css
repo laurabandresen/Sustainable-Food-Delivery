@@ -7,7 +7,34 @@ body {
     padding: 0;   
 }
 
-/* LANDING PAGE */
+/* TYPOGRAPHY */
+
+h1 {
+    font-family: "Source Serif 4", serif;
+    font-weight: 300;
+}
+
+h2 {
+    font-family: "Arimo", sans-serif;    
+    font-size: 25px;
+    font-weight: 400;
+}
+
+p {
+    font-family: "Arimo", sans-serif;
+    font-size: 14px;    
+
+}
+
+/* MOBIL VERSJON */
+
+@media (max-width: 430px) {
+    .hero_title {
+        font-size: 100px;
+    }
+}
+
+
 /* HEADER */
 
 header {
@@ -60,6 +87,106 @@ header {
     font-weight: 400;
 }
 
+/* FOOTER */
+
+.stay_updated {
+    background-color: #CB1D0B;
+    color: #ffffff;
+    height: fit-content;
+}
+
+.footer_logo{
+    font-family: "Source Serif 4", serif;
+    font-weight: 200;
+    font-size: 35px;
+    border-bottom: #ffffff solid 1px;
+    margin: 0 0 0 35px;
+    padding-top: 35px;
+    padding-bottom: 10px;
+}
+
+.footer_title {
+    font-family: "Arimo", sans-serif;
+    margin: 35px;
+    padding-bottom: 30px;
+}
+
+footer p {
+    font-family: "Source Serif 4", serif;
+    width: 430px;
+    margin-left: 35px;
+    width: 350px;
+    font-weight: 100;
+    font-size: 16px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: 25px;
+    width: 100%;
+    max-width: 430px;
+    gap: 16px;
+    box-sizing: border-box;
+}
+
+form label {
+    font-size: 14px;
+    color: #E1EAF0;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+form input {
+    width: 350px;
+    height: 40px;
+    margin-left: 10px;
+    font-size: 16px;
+    color: #49484B;
+
+}
+
+form input::placeholder {
+    color: #49484B;
+    font-size: 16px;
+}
+
+form button {
+    color: #0B0A08;
+    font-size: 14px;
+    background-color: #E1EAF0;
+    border-style: none;
+    border-radius: 5px;
+    width: 370px;
+    height: 37px;
+    margin: 10px 0;
+    margin-bottom: 50px;
+    margin-left: 10px;
+}
+
+/* MOBIL VERSJON */
+
+@media (max-width: 430px) {
+    form button {
+        width: 330px;
+        margin-left: 6px;
+    }
+
+    form input {
+        width: 310px;
+        margin-left: 6px;
+    }
+}
+
+--> /* LANDING PAGE */ -->
 /* HERO SECTION */
 
 .hero {
@@ -102,30 +229,6 @@ header {
     width: 90%
 }
 
-/* TYPOGRAPHY */
-
-h1 {
-    font-family: "Source Serif 4", serif;
-    font-weight: 300;
-}
-
-h2 {
-    font-family: "Arimo", sans-serif;    
-    font-size: 25px;
-    font-weight: 400;
-}
-
-p {
-    font-family: "Arimo", sans-serif;
-    font-size: 14px;    
-
-}
-
-@media (max-width: 768px) {
-    .hero_title {
-        font-size: 100px;
-    }
-}
 
 /* MIDDEL SECTION */
 
@@ -184,7 +287,9 @@ p {
     margin: 25px 0;
     flex-shrink: 0;
 }
-@media (max-width: 768px) {
+
+/* MOBIL VERSJON */
+@media (max-width: 430px) {
     .middel_section {
         flex-direction: column;
     }
@@ -201,7 +306,7 @@ p {
     display: grid;
     grid-template-columns: 1fr 2fr;
     background-color: #F7F2DE;
-    border: #0B0A08 solid 0.5px;
+    border: #0B0A08 solid 1px;
 }
 
 .how_it_works h2 {
@@ -211,7 +316,7 @@ p {
     text-align: center;
     margin: 0;
     padding: 30px;
-    border-right: #0B0A08 solid 0.5px;
+    border-right: #0B0A08 solid 1px;
     font-weight: 400;
 }
 
@@ -254,7 +359,9 @@ p {
     margin: 0;
 }
 
-@media (max-width: 768px) {
+/* MOBIL VERSJON */
+
+@media (max-width: 430px) {
     .how_it_works {
         grid-template-columns: 1fr;
     }
@@ -354,7 +461,9 @@ p {
     cursor: pointer;
 }
 
-@media (max-width: 768px) {
+/* MOBIL VERSJON */
+
+@media (max-width: 430px) {
     .products {
         gap: 32px;
         overflow-x: auto;
@@ -367,103 +476,6 @@ p {
     }
 }
 
-/* FOOTER */
-
-.stay_updated {
-    background-color: #CB1D0B;
-    color: #ffffff;
-    height: fit-content;
-}
-
-.footer_logo{
-    font-family: "Source Serif 4", serif;
-    font-weight: 200;
-    font-size: 35px;
-    border-bottom: #ffffff solid 1px;
-    margin: 25px 0 0 35px;
-    padding-top: 35px;
-    padding-bottom: 10px;
-}
-
-.footer_title {
-    font-family: "Arimo", sans-serif;
-    margin: 35px;
-    padding-bottom: 30px;
-}
-
-footer p {
-    font-family: "Source Serif 4", serif;
-    width: 430px;
-    margin-left: 35px;
-    width: 350px;
-    font-weight: 100;
-    font-size: 16px;
-}
-
-form {
-    display: flex;
-    flex-direction: column;
-    align-items: start;
-    padding: 25px;
-    width: 100%;
-    max-width: 430px;
-    gap: 16px;
-    box-sizing: border-box;
-}
-
-form label {
-    font-size: 14px;
-    color: #E1EAF0;
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-    border: 0;
-}
-
-form input {
-    width: 350px;
-    height: 40px;
-    margin-left: 10px;
-    font-size: 16px;
-    color: #49484B;
-
-}
-
-form input::placeholder {
-    color: #49484B;
-    font-size: 16px;
-}
-
-form button {
-    color: #0B0A08;
-    font-size: 14px;
-    background-color: #E1EAF0;
-    border-style: none;
-    border-radius: 5px;
-    width: 370px;
-    height: 37px;
-    margin: 10px 0;
-    margin-bottom: 50px;
-    margin-left: 10px;
-}
-
-@media (max-width: 768px) {
-    form button {
-        width: 330px;
-        margin-left: 6px;
-    }
-
-    form input {
-        width: 310px;
-        margin-left: 6px;
-    }
-}
-
 --> /* PRODUCT PAGE*/ -->
 
 /* PRODUCE PAGE TOP */
@@ -471,17 +483,77 @@ form button {
 .popular_produce_2 {
     background-color: #F7F2DE;
     margin: 0;
+    border-top: #0B0A08 1px solid;
     padding: 0;
 }
 
 .popular_produce_2 h2 {
-    margin: 15px;
-    padding-top: 15px;
+    margin: 0;
+    padding-top: 40px;
+    margin-left: 40px;
 }
 
 .produce_text {
-    margin-left: 15px;
+    margin-left: 40px;
     width: 591px;
     height: 96px;
 }
 
+
+
+
+/* PRODUCTS SECTION */
+
+.products-2 {
+    display: grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap: 20px;
+    padding: 40px;
+}
+
+.product_image-2 {
+    position: relative;
+    width: 100%;
+    object-position: center;
+}
+
+.product_image-2 img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+}
+
+
+/* SEE OUR PARTNERING FARMS */
+
+.partnering_farms {
+    background-color: #F7F2DE;
+    display: flex;
+    flex-direction: row;
+    border-top: #0B0A08 1px solid;
+    height: auto;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.partnering_farms h2 {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    width: 40%;
+    border-right: #0B0A08 solid 1px;
+    align-self: stretch;
+    align-items: center;
+    margin: 0%;
+    flex-shrink: 0;
+}
+
+.map {
+    width: 60%;
+    justify-content: center;
+    align-self: center;
+    padding: 4%;
+}
