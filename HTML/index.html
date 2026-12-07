@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="../CSS/style.css">
-        <script src="script.js" defer></script>
+        <script src="../JavaScript/script.js" defer></script>
 
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,23 +14,23 @@
     </head>
   
     <body>
-        <div class="green-header-container">
+        <div class="green-header-container" id="green-menu">
                 <div class="green-menu">
-                    <button class="x-menu" type="button" aria-label="Close menu">
+                    <button class="x-menu" type="button" aria-label="Close menu" id="x">
                         X
                     </button>
                     <p class="fram">FRAM</p>
                 </div>
 
-            <div class="green-menu-container">
-                <p>PRODUCTS</p>
+            <nav class="green-menu-container">
+                <a href="products.html">PRODUCTS</a>
                 <p class="chat">CHAT</p>
                 <p class="checkout">CHECKOUT</p>
-            </div>
+            </nav>
         </div>
         <header>
 
-        <button class="header_menu" type="button" aria-label="Open menu">
+        <button class="header_menu" type="button" aria-label="Open menu" id="menu">
             <span></span>
             <span></span>
             <span></span>
@@ -54,7 +54,7 @@
                 <p>Updated every week</p>
                 <img src="../images/vegetables.png" alt="a varioty of vegetables">
                 <p>New produce is added continuosly as time goes by the seasons change.</p>
-                <button class="middel_button">Browse our selection</button>
+                <a class="middel_button" href="products.html">Browse our selection</a>
             </div>
 
             <div class="middel_section_line"></div>
@@ -64,7 +64,7 @@
                 <p>All your questions answered</p>
                 <img src="../images/farmer.png" alt="a man standing in a green field of sheeps">
                 <p>New produce is added continuosly as time goes by the seasons change.</p>
-                 <button class="middel_button">Go to chat</button>
+                 <a class="middel_button" href="chatbot.html">Go to chat</a>
             </div>
 
          </section>
@@ -149,20 +149,20 @@
         <h2 class="footer_title">STAY UPDATED</h2>
         <p>Sign up for out newsletter to be the first to know about new produce or other exciting news!</p>
 
-        <form>
-            <label for="name">First name</label>
+        <form id="stay-updated">
+            <label for="first-name">First name</label>
             <input 
             type="text" 
-            id="name" 
+            id="first-name" 
             name="First name"
             placeholder="First name"
             required
             >
            
-            <label for="email">E-mail address</label>
+            <label for="email-address">E-mail address</label>
             <input 
             type="email" 
-            id="email" 
+            id="email-address" 
             name="E-mail address"
             placeholder="E-mail address"
             required
