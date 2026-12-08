@@ -719,3 +719,39 @@ form button {
     }
 
 }
+
+/* CHATBOT PAGE */
+
+.chat {
+    background-color: #ffffff;
+    width: 70%;
+
+}
+
+.chat-container {
+
+}
+
+.chat-container p {
+    font-size: 18px;
+}
+
+.chat-container .answers {
+    background-color: #E1EAF0;
+    font-size: 16px;
+}
+
+.questions {
+    background-color: #F7F2DE;
+    width: fit-content;
+    font-size: 16px;
+}
+
+.send-question {
+    background-color: #CB1D0B;
+    color: #ffffff;
+    border-radius: 15px;
+    width: 60px;
+    height: 40px;
+    font-size: 20px;
+}
