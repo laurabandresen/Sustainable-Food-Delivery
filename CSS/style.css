@@ -287,7 +287,7 @@ form button {
 /* HERO SECTION */
 
 .hero {
-    background-image: url(../images/hero.png);
+    background-image: url(../images/hero.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -715,6 +715,12 @@ form button {
     border: solid 1px #ffffff;
 }
 
+.weather-error {
+    padding: 20px;
+    font-weight: 800;
+    color: #CB1D0B;
+}
+
 .map {
     width: 60%;
     justify-content: center;
@@ -737,9 +743,30 @@ form button {
         padding-top: 10%;
     }
 
+    .weather {
+        padding: 10px 25px 10px 25px;
+
+    }
+
+    .weather-section {
+        margin-bottom: none;
+        margin-top: 40px;
+    }
+
     .map {
         width: 100%;
         padding-bottom: 70px;
+        display: flex;
+        flex-direction: column;
     }
 
+}
+
+@media (max-width: 320px) {
+    .weather {
+        display: flex;
+    flex-direction: column;
+    padding-left: 5px;
+    padding-right: 5px;
+    }
 }

@@ -11,24 +11,18 @@ function getJson(url) {
     });
 }
 
-getJson(currentWeather)
-    .then(data => {showTemprature.textContent = data.current.temperature_2m;
-        showWind.textContent = data.current.wind_speed_10m;
-        showPrecipitation.textContent = data.current.precipitation;
-    })
-    .catch(error => console.error('Error', error));
-
 const showTemprature = document.getElementById('temprature');
 const showWind = document.getElementById('wind');
 const showPrecipitation = document.getElementById ('precipitation');
+const showWindDirection = document.getElementById ('wind-direction');
+const showWeatherError = document.getElementById ('weather-error');
 
-
-// function showValue() {
-//     showTemprature.textContent=('show')
-// }
-// function showValue() {
-//     showWind.classList.add('show')
-// }
-// function showValue () {
-//     showPrecipitation.classList.add('show')
-// }
+getJson(currentWeather)
+    .then(data => {showTemprature.textContent = data.current.temperature_2m +' '+ data.current_units.temperature_2m;
+        showWind.textContent = data.current.wind_speed_10m +' '+ data.current_units.wind_speed_10m;
+        showWindDirection.textContent = data.current.wind_direction_10m +' '+ data.current_units.wind_direction_10m;
+        showPrecipitation.textContent = data.current.precipitation +' '+ data.current_units.precipitation;
+    })
+    .catch(error => {console.error('Error', error);
+        showWeatherError.textContent = 'Data for Weather is currently unavailable!';
+    });
