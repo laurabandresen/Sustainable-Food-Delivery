@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="../CSS/style.css">
         <script src="../JavaScript/script.js" defer></script>
+        <script src="../JavaScript/weather.js" defer></script>
 
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,8 +15,21 @@
     </head>
   
     <body>
+         <div class="green-header-container" id="green-menu">
+                <div class="green-menu">
+                    <button class="x-menu" type="button" aria-label="Close menu" id="x">
+                        X
+                    </button>
+                    <p class="fram">FRAM</p>
+                </div>
+
+            <nav class="green-menu-container">
+                <a href="products.html">PRODUCTS</a>
+                <p class="checkout">CHECKOUT</p>
+            </nav>
+        </div>
         <header>
-        <button class="header_menu" type="button" aria-label="Open menu">
+        <button class="header_menu" type="button" aria-label="Open menu" id="menu">
             <span></span>
             <span></span>
             <span></span>
@@ -111,11 +125,22 @@
             </section>
 
             <section class="partnering_farms">
-                <h2>SEE OUR
+                
+                    <h2>SEE OUR
                     PARTNERING FARMS</h2>
 
                     <div class="map">
                         <iframe width="100%" height="401px" frameborder="0" style="border:0" src="https://www.google.com/maps/embed/v1/place?key=AIzaSyB2NIWI3Tv9iDPrlnowr_0ZqZWoAQydKJU&q=Braastad%20Gaard%2C%20Oppdalslinna%2C%20Roa%2C%20Norge&maptype=roadmap" allowfullscreen></iframe>
+                        <div class="weather-section">  
+                            <h2 class="current">CURRENT WEATHER CONDITIONS</h2>
+                            <p>Braastad Gaard, Røa</p>
+                            <div class="weather">
+                                <p>Temprature: <span id="temprature">12 </span></p>
+                                <p>Wind: <span id="wind"></span>5 m/s</p>
+                                <p>Precipitation: <span id="precipitation">2 mm</span></p>
+                            </div>
+                            <p><em>Weather data provided by Open-Meteo.</em></p>
+                        </div>
                     </div>
                 
             </section>
@@ -127,7 +152,7 @@
             <h2 class="footer_title">STAY UPDATED</h2>
                  <p>Sign up for out newsletter to be the first to know about new produce or other exciting news!</p>
 
-            <form>
+            <form id="stay-updated">
                 <label for="name">First name</label>
                 <input 
                 type="text" 

@@ -128,10 +128,6 @@ p {
     color: #0B0A08;
 }
 
-.green-menu-container .chat {
-    margin: 0;
-}
-
 .green-menu-container .checkout {
     margin-top: auto;
     margin-bottom: 20px;
@@ -693,11 +689,39 @@ form button {
     flex-shrink: 0;
 }
 
+.weather-section .current {
+    font-family: "Arimo", sans-serif;    
+    font-size: 25px;
+    font-weight: 400;
+    border: none;
+    width: 100%;
+}
+
+.weather-section {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.weather {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    background-color: #E1EAF0;
+    padding: 10px 40px 10px 40px;
+    border-radius: 20px;
+    border: solid 1px #ffffff;
+}
+
 .map {
     width: 60%;
     justify-content: center;
     align-self: center;
     padding: 4%;
+    display: flex;
+    flex-direction: column-reverse;
 }
 
 @media (max-width: 430px) {
@@ -718,40 +742,4 @@ form button {
         padding-bottom: 70px;
     }
 
-}
-
-/* CHATBOT PAGE */
-
-.chat {
-    background-color: #ffffff;
-    width: 70%;
-
-}
-
-.chat-container {
-
-}
-
-.chat-container p {
-    font-size: 18px;
-}
-
-.chat-container .answers {
-    background-color: #E1EAF0;
-    font-size: 16px;
-}
-
-.questions {
-    background-color: #F7F2DE;
-    width: fit-content;
-    font-size: 16px;
-}
-
-.send-question {
-    background-color: #CB1D0B;
-    color: #ffffff;
-    border-radius: 15px;
-    width: 60px;
-    height: 40px;
-    font-size: 20px;
 }
