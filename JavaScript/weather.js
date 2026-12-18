@@ -16,6 +16,7 @@ const showWind = document.getElementById('wind');
 const showPrecipitation = document.getElementById ('precipitation');
 const showWindDirection = document.getElementById ('wind-direction');
 const showWeatherError = document.getElementById ('weather-error');
+const showLoading = document.getElementById('loading');
 
 getJson(currentWeather)
     .then(data => {showTemprature.textContent = data.current.temperature_2m +' '+ data.current_units.temperature_2m;
@@ -25,4 +26,6 @@ getJson(currentWeather)
     })
     .catch(error => {console.error('Error', error);
         showWeatherError.textContent = 'Data for Weather is currently unavailable!';
+    })
+    .finally(() => {showLoading.textContent = '';
     });
