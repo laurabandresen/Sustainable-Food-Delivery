@@ -83,6 +83,7 @@ p {
     flex-shrink: 0;
 
 }
+
 .fram {
     font-family: "Source Serif 4", serif;
     font-size: 32px;
@@ -325,7 +326,6 @@ form button {
     color: #ffffff;
     width: 90%
 }
-
 
 /* MIDDEL SECTION */
 
@@ -619,9 +619,6 @@ form button {
         margin-left: 20px;
     }
 }
-
-
-
 
 /* PRODUCTS SECTION */
 
