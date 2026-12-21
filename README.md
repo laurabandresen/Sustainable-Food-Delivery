@@ -29,3 +29,13 @@ Integrating a chatbot page on desktop and mobile. Integrating the checkout funct
 
 ## Development process:
 This implementation is based on an existing Figma file delivered to us by Oslo Nye Fagskole. I developed the HTML on both pages first and then integrated semantic HTML. I then continued with styling the website using CSS and tried my best to get the placement, colors, lines, and typography right on both the landing page and product page. Then I went over to responsive design and used media queries and Chrome DevTools to help me with this. Then I went over to JavaScript and the API integration of Open-Meteo. At the end of my development process, I started testing and optimizing the webpage through Lighthouse. 
+
+## Learning resources
+
+The following course materials from Oslo Nye Fagskole (PRO1001: Frontend Essentials, 2026) were used throughout the development process:
+- Asynkron JavaScript
+- Control structure
+- DOM manipulation and actions
+- Integrating thrid-party APIs
+- Request methods, Fetch API and JSON
+- Use of Google Lighthouse
